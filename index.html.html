@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Gallegos | Pastelería Artesanal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        // Paleta personalizada basada en rosa y amarillo bebé
+                        pastel: {
+                            pink: '#fce7f3', 
+                            rosa: '#db2777', 
+                            yellow: '#fef08a'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #fffaf7; color: #57534e; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        
+        /* Estilos para el efecto flip de las tarjetas */
+        .flip-card { perspective: 1000px; width: 100%; height: 350px; }
+        .flip-card-inner { position: relative; width: 100%; height: 100%; text-align: center; transition: transform 0.6s; transform-style: preserve-3d; }
+        .flip-card:hover .flip-card-inner { transform: rotateY(180deg); }
+        .flip-card-front, .flip-card-back { position: absolute; width: 100%; height: 100%; backface-visibility: hidden; border-radius: 1rem; overflow: hidden; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+        .flip-card-front { background-color: white; }
+        .flip-card-back { background-color: #fef08a; color: #9f1239; transform: rotateY(180deg); padding: 20px; }
+    </style>
+</head>
+<body class="text-stone-800">
+
+    <nav class="flex justify-between items-center px-8 py-4 bg-white shadow-sm sticky top-0 z-50">
+        <div class="flex items-center">
+            <img src="https://cdn.shopify.com/s/files/1/0994/2319/1404/files/lagallegos__logo_final.png?v=1780919335" alt="Logo La Gallegos" class="h-12 w-auto">
+        </div>
+        <div class="space-x-6 text-sm font-medium uppercase tracking-widest hidden md:block text-rose-600">
+            <a href="#inicio" class="hover:text-yellow-500 transition">Inicio</a>
+            <a href="#sobre-mi" class="hover:text-yellow-500 transition">Sobre mí</a>
+            <a href="#productos" class="hover:text-yellow-500 transition">Productos</a>
+            <a href="#como-pedir" class="hover:text-yellow-500 transition">Cómo pedir</a>
+            <a href="#contacto" class="hover:text-yellow-500 transition">Contacto</a>
+        </div>
+    </nav>
+
+    <section id="inicio" class="relative h-[70vh] flex items-center justify-center overflow-hidden">
+        <img src="https://cdn.shopify.com/s/files/1/0994/2319/1404/files/5.jpg?v=1780919374" alt="Hero background" class="absolute inset-0 w-full h-full object-cover brightness-50">
+        <div class="text-center px-4 relative z-10 text-white">
+            <h1 class="text-5xl md:text-7xl mb-6">La Gallegos<br>Pastelería</h1>
+            <p class="text-lg mb-8 max-w-lg mx-auto italic font-light">Elaborado con dedicación, aprendizaje y mucho amor.</p>
+            <a href="#productos" class="bg-yellow-200 text-rose-800 px-8 py-3 rounded-full font-bold hover:bg-yellow-300 transition shadow-lg">Ver productos</a>
+        </div>
+    </section>
+
+    <section id="sobre-mi" class="py-20 px-8 max-w-5xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="rounded-3xl p-2 shadow-inner bg-rose-50">
+                <img src="https://cdn.shopify.com/s/files/1/0994/2319/1404/files/7cf09053-c885-4005-ab49-1f9619f719ee.jpg?v=1780919733" alt="La pastelera" class="rounded-2xl w-full h-auto object-cover shadow-lg">
+            </div>
+            <div>
+                <h2 class="text-4xl mb-6 text-rose-600">Sobre mí</h2>
+                <p class="text-stone-700 leading-relaxed mb-4 text-justify">
+                    Mi historia con la pastelería comenzó mucho antes de imaginar que se convertiría en un proyecto propio. Nació en mi hogar, durante mi infancia, y especialmente gracias a mi mamá. Fue ella quien, poco a poco, me transmitió el amor por lo casero, por los aromas de la cocina y por esos momentos únicos que se crean alrededor de una receta compartida.
+                </p>
+                <p class="text-stone-700 leading-relaxed mb-4 text-justify">
+                    Por eso, La Gallegos Pastelería no es solo el nombre de mi emprendimiento. También es un homenaje a ella, a su historia y al legado que dejó en mí, que hoy sigue presente en cada elaboración.
+                </p>
+                <p class="text-stone-700 leading-relaxed mb-4 text-justify">
+                    Además de dedicarme a la docencia, decidí seguir formándome en aquello que tanto me apasiona. Realicé cursos de gastronomía, panadería y pastelería, y durante la pandemia aproveché el tiempo para continuar perfeccionándome y adquiriendo nuevos conocimientos.
+                </p>
+                <p class="text-stone-700 leading-relaxed text-justify">
+                    Este proyecto comenzó de una manera muy simple: preparando productos para compartir con amigos y familiares. Sus devoluciones, recomendaciones y el cariño con el que recibían cada creación fueron marcando el camino. Así, casi sin darme cuenta, fui construyendo este sueño que hoy se convirtió en La Gallegos Pastelería, un espacio donde cada producto está elaborado con dedicación, aprendizaje y mucho amor por lo que hago.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="productos" class="py-20 bg-rose-50">
+        <div class="max-w-6xl mx-auto px-8">
+            <h2 class="text-4xl text-center mb-16 text-rose-600">Mis Productos</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                
+                <!-- Alfajor Marplatense -->
+                <div class="flip-card">
+                    <div class="flip-card-inner shadow-lg">
+                        <div class="flip-card-front">
+                            <img src="https://cdn.shopify.com/s/files/1/0994/2319/1404/files/6.jpg?v=1780919395" class="w-full h-64 object-cover">
+                            <div class="p-4 font-bold text-lg text-rose-700">Alfajor Marplatense</div>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3 class="text-2xl mb-4 font-bold">Presentación</h3>
+                            <p class="text-lg">Unidad / Docena</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Alfajor de Maicena -->
+                <div class="flip-card">
+                    <div class="flip-card-inner shadow-lg">
+                        <div class="flip-card-front">
+                            <img src="https://cdn.shopify.com/s/files/1/0994/2319/1404/files/5.jpg?v=1780919374" class="w-full h-64 object-cover">
+                            <div class="p-4 font-bold text-lg text-rose-700">Alfajor de Maicena</div>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3 class="text-2xl mb-4 font-bold">Presentación</h3>
+                            <p class="text-lg">Pack x6 / Docena</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cookies -->
+                <div class="flip-card">
+                    <div class="flip-card-inner shadow-lg">
+                        <div class="flip-card-front">
+                            <img src="https://cdn.shopify.com/s/files/1/0994/2319/1404/files/8fe9cea2-9b6e-45aa-b31e-780f21977c08.jpg?v=1780919363" class="w-full h-64 object-cover">
+                            <div class="p-4 font-bold text-lg text-rose-700">Cookies</div>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3 class="text-2xl mb-4 font-bold">Presentación</h3>
+                            <p class="text-lg">Por unidad / Pack regalo</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Arrollado -->
+                <div class="flip-card">
+                    <div class="flip-card-inner shadow-lg">
+                        <div class="flip-card-front">
+                            <img src="https://cdn.shopify.com/s/files/1/0994/2319/1404/files/20220203_201629.jpg?v=1780919413" class="w-full h-64 object-cover">
+                            <div class="p-4 font-bold text-lg text-rose-700">Arrollado</div>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3 class="text-2xl mb-4 font-bold">Presentación</h3>
+                            <p class="text-lg">Por pieza completa</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lemon -->
+                <div class="flip-card">
+                    <div class="flip-card-inner shadow-lg">
+                        <div class="flip-card-front">
+                            <img src="https://cdn.shopify.com/s/files/1/0994/2319/1404/files/20220128_002705.jpg?v=1780919424" class="w-full h-64 object-cover">
+                            <div class="p-4 font-bold text-lg text-rose-700">Lemon</div>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3 class="text-2xl mb-4 font-bold">Presentación</h3>
+                            <p class="text-lg">Tamaño único</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mini Rogel -->
+                <div class="flip-card">
+                    <div class="flip-card-inner shadow-lg">
+                        <div class="flip-card-front">
+                            <img src="https://cdn.shopify.com/s/files/1/0994/2319/1404/files/20220113_153041.jpg?v=1780919471" class="w-full h-64 object-cover">
+                            <div class="p-4 font-bold text-lg text-rose-700">Mini Rogel</div>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3 class="text-2xl mb-4 font-bold">Presentación</h3>
+                            <p class="text-lg">Individual / Caja x6</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profiteroles -->
+                <div class="flip-card">
+                    <div class="flip-card-inner shadow-lg">
+                        <div class="flip-card-front">
+                            <img src="https://cdn.shopify.com/s/files/1/0994/2319/1404/files/20211205_170308.jpg?v=1780919492" class="w-full h-64 object-cover">
+                            <div class="p-4 font-bold text-lg text-rose-700">Profiteroles</div>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3 class="text-2xl mb-4 font-bold">Presentación</h3>
+                            <p class="text-lg">Docena</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="como-pedir" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-8 text-center">
+            <h2 class="text-4xl mb-12 text-rose-600">¿Cómo comprar?</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-6 bg-rose-50 rounded-2xl shadow-sm">
+                    <div class="text-3xl mb-4 text-rose-500"><i class="fas fa-hand-pointer"></i></div>
+                    <h3 class="text-xl mb-2 font-bold text-rose-700">Elegí</h3>
+                    <p>Mira nuestro catálogo y elegí tus favoritos.</p>
+                </div>
+                <div class="p-6 bg-rose-50 rounded-2xl shadow-sm">
+                    <div class="text-3xl mb-4 text-rose-500"><i class="fab fa-whatsapp"></i></div>
+                    <h3 class="text-xl mb-2 font-bold text-rose-700">Contactame</h3>
+                    <p>Escribime por WhatsApp para confirmar stock.</p>
+                </div>
+                <div class="p-6 bg-rose-50 rounded-2xl shadow-sm">
+                    <div class="text-3xl mb-4 text-rose-500"><i class="fas fa-truck"></i></div>
+                    <h3 class="text-xl mb-2 font-bold text-rose-700">Recibí</h3>
+                    <p>Acordamos el punto de entrega o retiro.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto" class="py-12 bg-rose-200 text-rose-900 text-center">
+        <div class="max-w-4xl mx-auto px-8">
+            <h2 class="text-2xl font-bold mb-6">La Gallegos</h2>
+            <div class="flex justify-center space-x-8 text-3xl mb-8">
+                <a href="https://wa.link/tmqoao" target="_blank" class="hover:text-white transition"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://www.instagram.com/lagallegos.pasteleria/" target="_blank" class="hover:text-white transition"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p class="font-bold uppercase tracking-widest text-sm">Ubicación</p>
+            <p class="mt-2 text-rose-700">La Plata</p>
+            <p class="mt-8 text-xs opacity-70">&copy; 2026 La Gallegos - Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
